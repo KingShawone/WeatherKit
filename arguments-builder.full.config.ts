@@ -1,4 +1,4 @@
-import { defineConfig } from "@iringo/arguments-builder";
+mport { defineConfig } from "@iringo/arguments-builder";
 
 type Arg = {
     key: string;
@@ -349,7 +349,7 @@ export const storage: Arg[] = [
     {
         key: "Storage",
         name: "[储存] 配置类型",
-        defaultValue: "Argument",
+        defaultValue: "PersistentStore",
         type: "string",
         exclude: ["boxjs"],
         options: [

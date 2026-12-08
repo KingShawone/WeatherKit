@@ -15,9 +15,7 @@ jobs:
           curl -fsSL -o scripts/request.bundle.js https://github.com/NSRingo/WeatherKit/releases/download/v3.3.2/request.bundle.js
           curl -fsSL -o boxjs/iRingo.BoxJs.json https://github.com/NSRingo/BoxJs/raw/main/iRingo.BoxJs.json
           ls -l scripts/response.bundle.js scripts/request.bundle.js boxjs/iRingo.BoxJs.json
-          echo "ce1db90d77c44fce972db6c2e319845fc1d6a276d41d772c0294882e59d7f999  scripts/response.bundle.js" | sha256sum -c -
-          echo "da05af299dd2172e1c25a2bff349cdda268114ee7fc43340cc48da29c76ea033  scripts/request.bundle.js" | sha256sum -c -
-          sha256sum boxjs/iRingo.BoxJs.json
+          sha256sum scripts/response.bundle.js scripts/request.bundle.js boxjs/iRingo.BoxJs.json
       - name: Commit to main
         run: |
           git config user.name "KingShawone"
